@@ -3,7 +3,7 @@
 Proyecto hilo conductor para las sesiones de **Git y GitHub (2h + 2h)** del Máster de Data Science en Streaming (DKS).
 
 ## Estructura
-
+Esto es una prueba de pol
 ```text
 proyecto-base/
 ├── README.md
