@@ -18,7 +18,7 @@ proyecto-base/
 │   └── metricas.py
 └── tests/test_metricas.py     # Tests sin dependencias externas (unittest)
 ```
-
+PRUEBA DE SINCRONIZACIÓN ENTREL LOCAL Y EL REPOSITORIO DE GITHUB
 ## Cómo ejecutar
 
 ```bash
